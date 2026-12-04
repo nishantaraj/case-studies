@@ -73,4 +73,4 @@ Three process questions from the founder — a pre-counselling form, a schedulin
 [Sales CRM and meeting intelligence](Sales-CRM-And-Meeting-Intelligence.md) is the same problem at team scale. [Automation safety engineering](../05-Automation-And-AI/Automation-Safety-Engineering.md) covers the guardrails that matter once sending stops being one tap.
 
 ## A note on confidentiality
-The practice, its founder, its clients and its brand are not named here, and nothing in this write-up is drawn from client records. This was built in a professional engagement; the design thinking is mine to describe, the data is not.
+This was built independently, outside my main role. The practice, its founder, its clients and its brand are not named, and nothing in this write-up is drawn from client records. The design thinking is mine to describe. The data is not.
