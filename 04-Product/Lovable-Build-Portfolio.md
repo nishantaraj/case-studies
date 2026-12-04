@@ -17,6 +17,8 @@ The company's internal and student-facing software is built with Lovable on top 
 | Student website | A catalogue-driven programme finder with a consent-gated AI concierge | [LMS-And-Portals](LMS-And-Portals.md) |
 | Programme and fellowship sites | A family of brand sites built from one readiness checklist. They read the shared catalogue and promo engine and keep only their own pages | [Application-Portal](Application-Portal.md) |
 | Research access portal | Staff-only sign-in and approvals for a private research data store | n/a |
+| Sales CRM | One operational record behind every conversation, with meeting intelligence and an agent layer that must earn the right to send | [Sales-CRM-And-Meeting-Intelligence](../07-CRM-And-Sales-Operations/Sales-CRM-And-Meeting-Intelligence.md) |
+| Outreach platform | A contact database with per-field provenance, a global cooldown and testable targeting | [Outreach-And-Contact-Data-Platform](../07-CRM-And-Sales-Operations/Outreach-And-Contact-Data-Platform.md) |
 
 ## How they are built
 - React, TypeScript, Vite and Tailwind with shadcn components, TanStack Query for data, Recharts for charts.
@@ -33,3 +35,4 @@ The company's internal and student-facing software is built with Lovable on top 
 - **A circuit breaker on email.** Repeated send failures pause all sending until someone looks.
 - **Time is stored in UTC.**
 - **Tests on the logic that moves money.** Allocation, currency and code handling have automated tests.
+- **One module owns each timing and each outbound message.** Screens ask it; they never re-implement it. The preview and the sender are the same code.
